@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf5;
+    color: #3b2118;
+}
+header {
+    background: #3b2118;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h2 {
+    color: #e6bd70;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}  
+.banner {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+
+    background:
+        linear-gradient(
+            rgba(35, 15, 8, 0.60),
+            rgba(35, 15, 8, 0.60)
+        ),
+        url("marca.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+.conteudo {
+    max-width: 550px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.conteudo span {
+    color: #e9c47b;
+    font-weight: bold;
+}
+.conteudo h1 {
+    font-size: 30px;
+    margin: 20px 0;
+}
+.conteudo p {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+.botao, button {
+    background: #d9ad5d;
+    color: #321b12;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+}
+.promocao {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f1dfc1;
+    font-family: 'Times New Roman', Times, serif;
+}
+.promocao h1 {
+    color: #9b4c1f;
+    font-size: 45px;
+    margin: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.promocao p{
+    font-size: 17px;
+}
+.produtos {
+    padding: 55px 8%;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.produtos h2 {
+    margin-bottom: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.card {
+    background: white;
+    width: 270px;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0002;
+}
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+.card h3 {
+    margin: 15px 0;
+}
+.antigo {
+    text-decoration: line-through;
+    color: gray;
+}
+.preco {
+    color: #a64d20;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 10px;
+}
+.card button {
+    width: 100%;
+}
+footer {
+    background: #3b2118;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 17px;
+}
+footer h2 {
+    color: #e6bd70;
+    margin-bottom: 10px;
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 5px;
+    }
+    .conteudo h1 {
+        font-size: 32px;
+    }
+}
